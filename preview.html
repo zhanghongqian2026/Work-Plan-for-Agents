@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026年下半年｜百鉴智能体工作计划 Index</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #64748b;
+      --blue: #1f4e79;
+      --blue2: #2f75b5;
+      --cyan: #18a2b8;
+      --orange: #f59e0b;
+      --green: #16a34a;
+      --purple: #7c3aed;
+      --red: #dc2626;
+      --line: #d9e2ef;
+      --shadow: 0 10px 30px rgba(31, 78, 121, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+      background: radial-gradient(circle at top left, #eaf3ff 0, #f4f7fb 32%, #f8fafc 100%);
+      color: var(--text);
+    }
+
+    .page {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 34px 42px 46px;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 260px;
+      background: linear-gradient(135deg, #173b61 0%, #245c91 48%, #36a3bd 100%);
+      color: #fff;
+      border-radius: 28px;
+      padding: 34px 40px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 480px;
+      height: 480px;
+      right: -160px;
+      top: -190px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.14);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 360px;
+      height: 360px;
+      right: 90px;
+      bottom: -240px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.10);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 12px;
+      border: 1px solid rgba(255,255,255,0.42);
+      border-radius: 999px;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+      background: rgba(255,255,255,0.12);
+      backdrop-filter: blur(4px);
+    }
+
+    h1 {
+      margin: 18px 0 12px;
+      font-size: 40px;
+      line-height: 1.18;
+      letter-spacing: -0.3px;
+    }
+
+    .hero-subtitle {
+      font-size: 18px;
+      line-height: 1.65;
+      color: rgba(255,255,255,0.92);
+      margin: 0;
+      max-width: 790px;
+    }
+
+    .hero-summary {
+      background: rgba(255,255,255,0.13);
+      border: 1px solid rgba(255,255,255,0.24);
+      border-radius: 22px;
+      padding: 22px;
+      backdrop-filter: blur(6px);
+    }
+
+    .hero-summary h2 {
+      margin: 0 0 14px;
+      font-size: 22px;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 11px;
+    }
+
+    .summary-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 11px 12px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 14px;
+      line-height: 1.45;
+      font-size: 15px;
+    }
+
+    .dot {
+      flex: 0 0 9px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #fff;
+      margin-top: 6px;
+    }
+
+    .section-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin: 34px 0 16px;
+    }
+
+    .section-title h2 {
+      margin: 0;
+      font-size: 26px;
+      color: #173b61;
+    }
+
+    .section-title p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .five-cards {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: 0 8px 20px rgba(31, 78, 121, 0.07);
+      min-height: 238px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      right: -42px;
+      bottom: -42px;
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      background: rgba(47,117,181,0.08);
+    }
+
+    .icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 15px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+    }
+
+    .icon svg {
+      width: 26px;
+      height: 26px;
+      stroke: #fff;
+      fill: none;
+      stroke-width: 2.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .i-blue { background: var(--blue2); }
+    .i-green { background: var(--green); }
+    .i-orange { background: var(--orange); }
+    .i-purple { background: var(--purple); }
+    .i-cyan { background: var(--cyan); }
+
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      color: #173b61;
+    }
+
+    .card p {
+      margin: 0;
+      color: #475569;
+      font-size: 14.5px;
+      line-height: 1.55;
+    }
+
+    .card .tag {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 5px 10px;
+      background: #f1f5f9;
+      border-radius: 999px;
+      color: #334155;
+      font-size: 13px;
+    }
+
+    .main-layout {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 8px 20px rgba(31, 78, 121, 0.07);
+    }
+
+    .panel h3 {
+      margin: 0 0 18px;
+      font-size: 22px;
+      color: #173b61;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 14px;
+    }
+
+    .time-row {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 16px;
+      align-items: stretch;
+    }
+
+    .time-label {
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 700;
+      font-size: 18px;
+      min-height: 84px;
+    }
+
+    .time-content {
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 14px 16px;
+      background: #fbfdff;
+    }
+
+    .time-content strong {
+      display: block;
+      color: #173b61;
+      font-size: 16px;
+      margin-bottom: 7px;
+    }
+
+    .time-content span {
+      color: #526173;
+      line-height: 1.55;
+      font-size: 14.5px;
+    }
+
+    .matrix-wrap {
+      display: grid;
+      gap: 12px;
+    }
+
+    .matrix {
+      position: relative;
+      min-height: 312px;
+      background: linear-gradient(180deg, #f8fbff, #eef6ff);
+      border: 1px solid #d7e7f7;
+      border-radius: 20px;
+      padding: 20px;
+      overflow: hidden;
+    }
+
+    .top-gate {
+      width: 80%;
+      margin: 0 auto 16px;
+      padding: 16px;
+      text-align: center;
+      color: #fff;
+      background: linear-gradient(135deg, #1f4e79, #2f75b5);
+      border-radius: 18px;
+      font-size: 18px;
+      font-weight: 700;
+      box-shadow: 0 10px 22px rgba(31,78,121,0.18);
+    }
+
+    .arrow {
+      width: 2px;
+      height: 28px;
+      background: #93b7d9;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .arrow::after {
+      content: "";
+      position: absolute;
+      left: -5px;
+      bottom: -2px;
+      border-left: 6px solid transparent;
+      border-right: 6px solid transparent;
+      border-top: 8px solid #93b7d9;
+    }
+
+    .pool {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .pool-item {
+      background: #fff;
+      border: 1px solid #dbeafe;
+      border-radius: 14px;
+      padding: 13px 10px;
+      text-align: center;
+      font-size: 14px;
+      color: #334155;
+      min-height: 56px;
+      display: grid;
+      place-items: center;
+      line-height: 1.3;
+    }
+
+    .note {
+      color: var(--muted);
+      font-size: 14.5px;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 18px;
+      margin-top: 18px;
+    }
+
+    .list {
+      display: grid;
+      gap: 11px;
+    }
+
+    .list-item {
+      display: grid;
+      grid-template-columns: 30px 1fr;
+      gap: 10px;
+      align-items: start;
+      font-size: 14.5px;
+      color: #475569;
+      line-height: 1.5;
+    }
+
+    .num {
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 700;
+      font-size: 13px;
+      background: var(--blue2);
+    }
+
+    .risk .num { background: var(--red); }
+    .result .num { background: var(--green); }
+
+    .footer {
+      margin-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #64748b;
+      font-size: 13px;
+    }
+
+    .mini-line {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #cbd5e1, transparent);
+      flex: 1;
+      margin: 0 18px;
+    }
+
+    @media (max-width: 1120px) {
+      .hero-content,
+      .main-layout,
+      .bottom-grid {
+        grid-template-columns: 1fr;
+      }
+      .five-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .page {
+        padding: 20px 16px;
+      }
+      .hero {
+        padding: 26px 22px;
+      }
+      h1 {
+        font-size: 30px;
+      }
+      .five-cards {
+        grid-template-columns: 1fr;
+      }
+      .time-row {
+        grid-template-columns: 1fr;
+      }
+      .pool {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+      .page {
+        max-width: none;
+        padding: 16px;
+      }
+      .hero, .card, .panel {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="hero-content">
+        <div>
+          <div class="eyebrow">2026年下半年｜百鉴智能体工作计划</div>
+          <h1>从“单个智能体建设”升级为<br/>“智能体产品体系建设”</h1>
+          <p class="hero-subtitle">
+            下半年工作聚焦五条主线：完成现有智能体迁移，启动自有智能体中台，打造爆款智能体，建设智能体集/矩阵，探索AI Native专业服务方案。最终形成可展示、可运营、可复用、可交付的智能体体系。
+          </p>
+        </div>
+        <div class="hero-summary">
+          <h2>计划总结</h2>
+          <div class="summary-grid">
+            <div class="summary-item"><span class="dot"></span><span><b>短期：</b>先完成迁移、盘点、质量筛选和客户展示。</span></div>
+            <div class="summary-item"><span class="dot"></span><span><b>中期：</b>启动中台建设，形成智能体统一管理、反馈闭环和质量管控能力。</span></div>
+            <div class="summary-item"><span class="dot"></span><span><b>重点：</b>围绕出海、CRS、离岸、隐私合规、知识产权打造爆款智能体。</span></div>
+            <div class="summary-item"><span class="dot"></span><span><b>升级：</b>建设统一入口，让系统根据客户诉求自动匹配专业智能体。</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-title">
+      <h2>一、五条工作主线</h2>
+      <p>迁移打底｜中台承接｜爆款引流｜矩阵升级｜服务转化</p>
+    </div>
+
+    <section class="five-cards">
+      <article class="card">
+        <div class="icon i-blue">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/><path d="M18 15l3 3-3 3"/></svg>
+        </div>
+        <h3>智能体迁移</h3>
+        <p>将现有智能体迁移至自研使用页，统一入口、统一展示体验，形成迁移问题清单</p>
+        <span class="tag">7月中旬完成核心迁移</span>
+      </article>
+
+      <article class="card">
+        <div class="icon i-green">
+          <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>
+        </div>
+        <h3>智能体中台</h3>
+        <p>建设模型、数据、接口、权限、日志、反馈、测试和质量管理等基础平台能力</p>
+        <span class="tag">7月规划｜8月启动</span>
+      </article>
+
+      <article class="card">
+        <div class="icon i-orange">
+          <svg viewBox="0 0 24 24"><path d="M12 3l2.4 5 5.6.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.6-.8L12 3z"/></svg>
+        </div>
+        <h3>爆款智能体</h3>
+        <p>围绕客户高频需求，打造可展示、可引流、可沉淀、可交付的标杆智能体</p>
+        <span class="tag">离岸｜CRS｜出海｜知产</span>
+      </article>
+
+      <article class="card">
+        <div class="icon i-purple">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="18" r="3"/><path d="M12 8v4M10 13l-3 3M14 13l3 3"/></svg>
+        </div>
+        <h3>智能体集/矩阵</h3>
+        <p>建设统一入口和能力池，系统根据客户诉求自动识别、分流并匹配底层智能体</p>
+        <span class="tag">7月中下旬评审</span>
+      </article>
+
+      <article class="card">
+        <div class="icon i-cyan">
+          <svg viewBox="0 0 24 24"><path d="M4 18V6a2 2 0 0 1 2-2h9l5 5v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M14 4v6h6"/><path d="M8 15h8"/></svg>
+        </div>
+        <h3>AI Native专业服务</h3>
+        <p>围绕企业出海、隐私合规、知识产权，形成AI分析与专业人士复核协同的服务方案</p>
+        <span class="tag">方案化｜定制化｜可交付</span>
+      </article>
+    </section>
+
+    <section class="main-layout">
+      <div class="panel">
+        <h3>二、阶段推进节奏</h3>
+        <div class="timeline">
+          <div class="time-row">
+            <div class="time-label" style="background:#2f75b5;">7月</div>
+            <div class="time-content">
+              <strong>迁移、盘点、筛选、规划</strong>
+              <span>完成智能体迁移；梳理客户/专业人士智能体；建立白名单和下架清单；完成智能体集方案并准备评审。</span>
+            </div>
+          </div>
+          <div class="time-row">
+            <div class="time-label" style="background:#16a34a;">8月</div>
+            <div class="time-content">
+              <strong>中台启动、首批爆款建设</strong>
+              <span>启动自有智能体中台一期；推进首批爆款智能体优化；完成智能体集原型设计和初步技术验证。</span>
+            </div>
+          </div>
+          <div class="time-row">
+            <div class="time-label" style="background:#f59e0b;">9-10月</div>
+            <div class="time-content">
+              <strong>验证、试点、客户反馈</strong>
+              <span>围绕智能体集和AI Native专业服务方案进行业务测试、客户试点和持续迭代。</span>
+            </div>
+          </div>
+          <div class="time-row">
+            <div class="time-label" style="background:#7c3aed;">11-12月</div>
+            <div class="time-content">
+              <strong>沉淀、复盘、规模化</strong>
+              <span>形成成熟智能体清单、专业服务方案样板、智能体生产流程和下一阶段产品规划。</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>三、智能体集/矩阵目标形态</h3>
+        <div class="matrix">
+          <div class="top-gate">统一入口：用户提出业务诉求</div>
+          <div class="arrow"></div>
+          <div class="top-gate" style="background:linear-gradient(135deg,#475569,#1f2937); width:70%;">意图识别｜场景判断｜任务拆分</div>
+          <div class="arrow"></div>
+          <div class="pool">
+            <div class="pool-item">企业出海<br/>智能体集</div>
+            <div class="pool-item">知识产权<br/>智能体集</div>
+            <div class="pool-item">隐私合规<br/>智能体集</div>
+            <div class="pool-item">投资环境<br/>智能体集</div>
+            <div class="pool-item">劳动合规<br/>智能体集</div>
+            <div class="pool-item">其他方向<br/>智能体集</div>
+          </div>
+        </div>
+        <p class="note">
+          目标不是简单堆叠智能体，而是让系统能根据客户诉求自动识别需求、匹配能力、组合调用，并在必要环节引入专业人士复核。
+        </p>
+      </div>
+    </section>
+
+    <section class="bottom-grid">
+      <div class="panel">
+        <h3>四、关键产出</h3>
+        <div class="list result">
+          <div class="list-item"><div class="num">1</div><div>智能体中台规划、架构说明和一期功能清单。</div></div>
+          <div class="list-item"><div class="num">2</div><div>爆款智能体选题清单、演示脚本和标杆样板。</div></div>
+          <div class="list-item"><div class="num">3</div><div>智能体集需求文档、能力池、统一入口原型。</div></div>
+          <div class="list-item"><div class="num">4</div><div>出海、隐私合规、知识产权AI Native方案。</div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>五、质量管控</h3>
+        <div class="list">
+          <div class="list-item"><div class="num">验</div><div>验证稳定性、正确性、专业边界和输出结构。</div></div>
+          <div class="list-item"><div class="num">筛</div><div>仅展示使用体验稳定、结果可控的智能体。</div></div>
+          <div class="list-item"><div class="num">收</div><div>反馈统一归口，形成问题分类和修复闭环。</div></div>
+          <div class="list-item"><div class="num">下</div><div>不能稳定运行和体验差的智能体先下架。</div></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>六、主要风险</h3>
+        <div class="list risk">
+          <div class="list-item"><div class="num">1</div><div>接口调用失败、超时、报错，影响展示体验。</div></div>
+          <div class="list-item"><div class="num">2</div><div>需求库存不足，后续爆款智能体方向断档。</div></div>
+          <div class="list-item"><div class="num">3</div><div>智能体集停留在概念层，缺少自动匹配能力。</div></div>
+          <div class="list-item"><div class="num">4</div><div>AI输出与专业服务边界不清，带来合规风险。</div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      <span>汇报人：张洪千</span>
+      <div class="mini-line"></div>
+      <span>2026年下半年智能体工作计划｜内部汇报</span>
+    </div>
+  </main>
+</body>
+</html>
